@@ -11,4 +11,4 @@
 ![](https://cdn.discordapp.com/attachments/779108988675424317/798634840425103461/unknown.png)
 7. Move the downloaded file (most likely called "mctexturepack.zip") into the "resourcepacks" folder.
 8. Open Minecraft and activate the resource pack in settings.
-9. If you need help go here: ![Discord](https://img.shields.io/discord/798595245725712385?label=Discord&logo=Discord&style=plastic)
+9. If you need help go here: ![Discord](https://img.shields.io/discord/798595245725712385?label=Discord&logo=Discord)
